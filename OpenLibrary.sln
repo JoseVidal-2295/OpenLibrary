@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34322.80
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{1B7631F9-6BD8-4214-82CD-FB62C707C9A4}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OpenLibrary.Core", "src\OpenLibrary.Core\OpenLibrary.Core.csproj", "{272E9C76-656C-4881-8219-5683F1F84437}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OpenLibrary.WinForms", "src\OpenLibrary.WinForms\OpenLibrary.WinForms.csproj", "{FBAAFAB0-9405-489D-84A4-C58F6AA50226}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{272E9C76-656C-4881-8219-5683F1F84437}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{272E9C76-656C-4881-8219-5683F1F84437}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{272E9C76-656C-4881-8219-5683F1F84437}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{272E9C76-656C-4881-8219-5683F1F84437}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FBAAFAB0-9405-489D-84A4-C58F6AA50226}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBAAFAB0-9405-489D-84A4-C58F6AA50226}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBAAFAB0-9405-489D-84A4-C58F6AA50226}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBAAFAB0-9405-489D-84A4-C58F6AA50226}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{272E9C76-656C-4881-8219-5683F1F84437} = {1B7631F9-6BD8-4214-82CD-FB62C707C9A4}
+		{FBAAFAB0-9405-489D-84A4-C58F6AA50226} = {1B7631F9-6BD8-4214-82CD-FB62C707C9A4}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2B0C4A35-140A-4A9D-889E-801048CC8EA9}
+	EndGlobalSection
+EndGlobal
