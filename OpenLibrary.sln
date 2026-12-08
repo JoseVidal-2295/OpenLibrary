@@ -9,6 +9,10 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OpenLibrary.Core", "src\Ope
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OpenLibrary.WinForms", "src\OpenLibrary.WinForms\OpenLibrary.WinForms.csproj", "{FBAAFAB0-9405-489D-84A4-C58F6AA50226}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{A92F18FD-C23A-415C-80A4-17E831486394}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OpenLibrary.Core.Tests", "tests\OpenLibrary.Core.Tests\OpenLibrary.Core.Tests.csproj", "{6307FCAC-B17F-4759-BA92-CABED5CF6827}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -23,11 +27,16 @@ Global
 		{FBAAFAB0-9405-489D-84A4-C58F6AA50226}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FBAAFAB0-9405-489D-84A4-C58F6AA50226}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FBAAFAB0-9405-489D-84A4-C58F6AA50226}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6307FCAC-B17F-4759-BA92-CABED5CF6827}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6307FCAC-B17F-4759-BA92-CABED5CF6827}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6307FCAC-B17F-4759-BA92-CABED5CF6827}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6307FCAC-B17F-4759-BA92-CABED5CF6827}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
+		{6307FCAC-B17F-4759-BA92-CABED5CF6827} = {A92F18FD-C23A-415C-80A4-17E831486394}
 		{272E9C76-656C-4881-8219-5683F1F84437} = {1B7631F9-6BD8-4214-82CD-FB62C707C9A4}
 		{FBAAFAB0-9405-489D-84A4-C58F6AA50226} = {1B7631F9-6BD8-4214-82CD-FB62C707C9A4}
 	EndGlobalSection
